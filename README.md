@@ -1,8 +1,21 @@
 # Martins6 Homebrew Tap
 
-Homebrew tap for [Simple Beads](https://github.com/Martins6/simple-beads).
+Homebrew formulas for Martins6's tools.
 
-After the first stable release is published, install it with:
+## opencode-jobs
+
+Schedule recurring OpenCode agent jobs with launchd, systemd, or cron.
+
+```sh
+brew install Martins6/tap/opencode-jobs
+```
+
+`Formula/opencode-jobs.rb` is generated from the release checksums by the
+[opencode-jobs](https://github.com/Martins6/opencode-jobs) release workflow.
+
+## Simple Beads
+
+A lightweight, local-only task management CLI.
 
 ```sh
 brew install Martins6/tap/sb
