@@ -2,6 +2,17 @@
 
 Homebrew formulas for Martins6's tools.
 
+## Acolyte
+
+A runtime for a folder of agents, powered by OpenCode.
+
+```sh
+brew install Martins6/tap/acolyte
+```
+
+`Formula/acolyte.rb` uses the platform archives and SHA-256 checksums attached
+to each [Acolyte](https://github.com/Martins6/acolyte) release.
+
 ## opencode-jobs
 
 Schedule recurring OpenCode agent jobs with launchd, systemd, or cron.
