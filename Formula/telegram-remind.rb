@@ -5,21 +5,21 @@ class TelegramRemind < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Martins6/telegram-remind/releases/download/v0.1.3/telegram-remind_darwin_arm64.tar.gz"
-      sha256 "a7551c96d7c7e5ab552bc7052eaf58fe824cedd19cd655f7fdad88b12fcc8be2"
+      url "https://github.com/Martins6/telegram-remind/releases/download/v0.1.4/telegram-remind_darwin_arm64.tar.gz"
+      sha256 "14a39d1c4d072dd5f10d9d031d81e15be2a20805e6e77b8ea0f6553c36f24890"
     else
-      url "https://github.com/Martins6/telegram-remind/releases/download/v0.1.3/telegram-remind_darwin_amd64.tar.gz"
-      sha256 "053b288615d1fe3c38f7fb49a4cc8fe0f42d8bbe75d448763c7fbd7417572c40"
+      url "https://github.com/Martins6/telegram-remind/releases/download/v0.1.4/telegram-remind_darwin_amd64.tar.gz"
+      sha256 "f6ef7c8454a4be83e0480c01c6083fc89fa35c92607b83b2f5d9e32748db0b8b"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Martins6/telegram-remind/releases/download/v0.1.3/telegram-remind_linux_arm64.tar.gz"
-      sha256 "9e2acf8d9f3084c099145f4eb35d97cbdb246fdee531d54767204bc5285f7b42"
+      url "https://github.com/Martins6/telegram-remind/releases/download/v0.1.4/telegram-remind_linux_arm64.tar.gz"
+      sha256 "36b68c7ecf04c05a06b21034d6e5d40a63146988186e67aca31844555bd878a9"
     else
-      url "https://github.com/Martins6/telegram-remind/releases/download/v0.1.3/telegram-remind_linux_amd64.tar.gz"
-      sha256 "32e0f250c7dbb83733cc4316ee46c72d0dd8f94e7c3a52ed37e33fb531119418"
+      url "https://github.com/Martins6/telegram-remind/releases/download/v0.1.4/telegram-remind_linux_amd64.tar.gz"
+      sha256 "bb524069fda87427c2f5f4e6b53305097797e138bfcc8e51fcfc2adc8fe10307"
     end
   end
 
