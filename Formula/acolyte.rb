@@ -5,21 +5,21 @@ class Acolyte < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Martins6/acolyte/releases/download/v0.8.2/acolyte_darwin_arm64.tar.gz"
-      sha256 "40f37fcc803b22b2c90c646b4857937b455bf7c065822bc91a80f0a002f5e70b"
+      url "https://github.com/Martins6/acolyte/releases/download/v0.9.0/acolyte_darwin_arm64.tar.gz"
+      sha256 "854b051e99c676c8ff84b6aea0886689f3233320df1998435778bed61dfe3068"
     else
-      url "https://github.com/Martins6/acolyte/releases/download/v0.8.2/acolyte_darwin_amd64.tar.gz"
-      sha256 "830925810b8b207c49572dc33a9363ca9c5cbf1244754cc01a01d1d6eb97009c"
+      url "https://github.com/Martins6/acolyte/releases/download/v0.9.0/acolyte_darwin_amd64.tar.gz"
+      sha256 "aa25e2d53f49ddd548e11de93e84de944949f3f2ada7b23028ef951189696fc4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Martins6/acolyte/releases/download/v0.8.2/acolyte_linux_arm64.tar.gz"
-      sha256 "695248315898ff61f64fcade8063b0e593cb676e965533fa0b91a44aaff88c88"
+      url "https://github.com/Martins6/acolyte/releases/download/v0.9.0/acolyte_linux_arm64.tar.gz"
+      sha256 "7b2f866d2241537fc3aafa71e41c8fe2562c6796298deec1cc54af9920a7a49c"
     else
-      url "https://github.com/Martins6/acolyte/releases/download/v0.8.2/acolyte_linux_amd64.tar.gz"
-      sha256 "85d4754e770fb7590cd22ffee53a2e23816608a96a3d45e396030f9e666f2ea2"
+      url "https://github.com/Martins6/acolyte/releases/download/v0.9.0/acolyte_linux_amd64.tar.gz"
+      sha256 "ad8579f5af028931382616bfbfcd167f1b6aa52107249e8e45c16753e96cee5f"
     end
   end
 
@@ -28,6 +28,6 @@ class Acolyte < Formula
   end
 
   test do
-    assert_match "acolyte v0.8.2", shell_output("#{bin}/acolyte version")
+    assert_match "acolyte v0.9.0", shell_output("#{bin}/acolyte version")
   end
 end
