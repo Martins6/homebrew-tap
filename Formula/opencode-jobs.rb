@@ -5,21 +5,21 @@ class OpencodeJobs < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Martins6/opencode-jobs/releases/download/v0.1.0/opencode-jobs_darwin_arm64.tar.gz"
-      sha256 "764ede38593dba974717d831819cf9b404a815f1717ef2da3883465a154d721b"
+      url "https://github.com/Martins6/opencode-jobs/releases/download/v0.2.0/opencode-jobs_darwin_arm64.tar.gz"
+      sha256 "d6ccc4cb0477ee966d1d4c1f13006a9e7051fc60578f73d5eb90790a69f27870"
     else
-      url "https://github.com/Martins6/opencode-jobs/releases/download/v0.1.0/opencode-jobs_darwin_amd64.tar.gz"
-      sha256 "4bd16e49ed90ab356e46799b4f83025e129e0404ddca4942f0f440428a240554"
+      url "https://github.com/Martins6/opencode-jobs/releases/download/v0.2.0/opencode-jobs_darwin_amd64.tar.gz"
+      sha256 "469d9862dfca72c4debfe88e8fe7037b6c0027e76badd50e046615edd75b6dde"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Martins6/opencode-jobs/releases/download/v0.1.0/opencode-jobs_linux_arm64.tar.gz"
-      sha256 "9d808db2c4f34c51c600ddf3aa0c65eca13d35713ac6123934ad982539145065"
+      url "https://github.com/Martins6/opencode-jobs/releases/download/v0.2.0/opencode-jobs_linux_arm64.tar.gz"
+      sha256 "40a17ac4dfc2d40274e3ed56e06ebfec176d2c0d150cb3f11d62366775238903"
     else
-      url "https://github.com/Martins6/opencode-jobs/releases/download/v0.1.0/opencode-jobs_linux_amd64.tar.gz"
-      sha256 "3903a3274470b98291f84c26e11963aca5598b362dd9980fd624be2395ebb90b"
+      url "https://github.com/Martins6/opencode-jobs/releases/download/v0.2.0/opencode-jobs_linux_amd64.tar.gz"
+      sha256 "fba736e3b714e39951b61788b74013d9fb262062c32a679a6f1c32bed1816626"
     end
   end
 
